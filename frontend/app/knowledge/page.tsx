@@ -39,6 +39,7 @@ interface ArticleDetail {
   is_locked: number;
   child_count: number;
   favorite_count: number;
+  last_edited_datetime: string | null;
 }
 
 interface Breadcrumb {

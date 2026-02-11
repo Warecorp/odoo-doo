@@ -30,9 +30,9 @@ export default function EmployeesPage() {
 
   const employees = response?.data || [];
 
-  const departments = employees.length > 0
+  const departments = (employees.length > 0
     ? ["All", ...Array.from(new Set(employees.map((emp: any) => emp.department_name).filter(Boolean)))]
-    : ["All"];
+    : ["All"]) as string[];
 
   const filteredEmployees = employees.filter((employee: any) => {
     const matchesSearch = employee.name.toLowerCase().includes(search.toLowerCase());

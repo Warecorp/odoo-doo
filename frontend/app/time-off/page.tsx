@@ -11,13 +11,13 @@ import { CalendarDays, CheckCircle, Clock, XCircle, Calendar as CalendarIcon } f
 import { format } from 'date-fns'
 import dynamic from 'next/dynamic'
 import Link from 'next/link'
+import dayGridPlugin from '@fullcalendar/daygrid'
+import interactionPlugin from '@fullcalendar/interaction'
 
 const API_URL = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:3001'
 
 // Dynamically import FullCalendar to avoid SSR issues
 const FullCalendar = dynamic(() => import('@fullcalendar/react'), { ssr: false })
-const dayGridPlugin = dynamic(() => import('@fullcalendar/daygrid'), { ssr: false })
-const interactionPlugin = dynamic(() => import('@fullcalendar/interaction'), { ssr: false })
 
 export default function TimeOffPage() {
   const [stateFilter, setStateFilter] = useState('all')

@@ -14,7 +14,7 @@ import { cn } from "@/lib/utils";
 
 const API_URL = process.env.NEXT_PUBLIC_API_URL || "http://localhost:3001";
 
-const PRIORITY_COLORS = {
+const PRIORITY_COLORS: Record<number, string> = {
   0: "bg-gray-100 text-gray-700",
   1: "bg-blue-100 text-blue-700",
   2: "bg-yellow-100 text-yellow-700",

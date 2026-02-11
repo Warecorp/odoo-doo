@@ -1,7 +1,6 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  // Remove output: 'export' for development with dynamic routes
-  // output: 'export',
+  // Keep output export disabled for dynamic routes
   distDir: 'dist',
   images: {
     unoptimized: true,

@@ -1,5 +1,6 @@
 'use client'
 
+import { Suspense } from 'react'
 import { useQuery } from '@tanstack/react-query'
 import { useSearchParams } from 'next/navigation'
 import Link from 'next/link'
@@ -19,7 +20,7 @@ const PRIORITY_COLORS = {
   3: 'bg-red-100 text-red-700',
 }
 
-export default function OpportunitiesListPage() {
+function OpportunitiesContent() {
   const searchParams = useSearchParams()
   const type = searchParams?.get('type') || 'opportunity'
 
@@ -114,5 +115,13 @@ export default function OpportunitiesListPage() {
         </Card>
       )}
     </div>
+  )
+}
+
+export default function OpportunitiesListPage() {
+  return (
+    <Suspense fallback={<div className="p-6"><Skeleton className="h-96" /></div>}>
+      <OpportunitiesContent />
+    </Suspense>
   )
 }

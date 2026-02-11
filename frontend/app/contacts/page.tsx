@@ -20,6 +20,7 @@ interface Partner {
   phone: string | null
   mobile: string | null
   is_company: number
+  active: number
   company_name: string | null
   country_name: string | null
   image_128: string | null

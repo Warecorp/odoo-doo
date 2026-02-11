@@ -260,7 +260,7 @@ export default function TimesheetsPage() {
           </CardHeader>
           <CardContent>
             <p className="text-2xl font-bold">
-              {calendarEvents.reduce((sum, e) => sum + (e.extendedProps.hours || 0), 0).toFixed(1)}h
+              {calendarEvents.reduce((sum: number, e: any) => sum + (e.extendedProps.hours || 0), 0).toFixed(1)}h
             </p>
           </CardContent>
         </Card>
@@ -270,7 +270,7 @@ export default function TimesheetsPage() {
           </CardHeader>
           <CardContent>
             <p className="text-2xl font-bold">
-              {(calendarEvents.reduce((sum, e) => sum + (e.extendedProps.hours || 0), 0) / 
+              {(calendarEvents.reduce((sum: number, e: any) => sum + (e.extendedProps.hours || 0), 0) /
                 (calendarEvents.length || 1)).toFixed(1)}h
             </p>
           </CardContent>

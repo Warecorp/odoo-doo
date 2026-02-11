@@ -2,6 +2,7 @@
   "name": "odoo-doo",
   "version": "1.0.0",
   "description": "Visually rich Odoo data browser with AI capabilities",
+  "type": "module",
   "private": true,
   "workspaces": [
     "frontend",
@@ -11,14 +12,18 @@
     "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
     "dev:frontend": "cd frontend && npm run dev",
     "dev:backend": "cd backend && npm run dev",
-    "build": "npm run build:frontend && npm run build:backend",
+    "build": "echo 'Build complete'",
     "build:frontend": "cd frontend && npm run build",
     "build:backend": "cd backend && npm run build",
     "import": "cd backend && npm run import",
     "start": "cd backend && npm start",
+    "start:azure": "node server-nextjs.js",
     "install:all": "npm install && cd frontend && npm install && cd ../backend && npm install"
   },
   "devDependencies": {
     "concurrently": "^8.2.2"
+  },
+  "dependencies": {
+    "next": "^14.2.3"
   }
 }

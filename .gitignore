@@ -47,3 +47,14 @@ binaries/
 *.swp
 *.swo
 *~
+
+# Azure deployment artifacts
+deploy*.zip
+azure-logs*.zip
+LogFiles/
+deployments/
+*.output
+
+# Temporary server test files
+start-azure.sh
+server-test.js

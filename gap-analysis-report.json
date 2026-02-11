@@ -1,0 +1,2763 @@
+{
+  "timestamp": "2026-02-06T15:16:46.844593",
+  "summary": {
+    "synced": 0,
+    "stale": 0,
+    "export_needed": 341,
+    "import_needed": 51,
+    "odoo_only": 0
+  },
+  "details": {
+    "SYNCED": [],
+    "STALE": [],
+    "EXPORT_NEEDED": [
+      {
+        "model": "account.account",
+        "odoo_count": 186,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Account"
+      },
+      {
+        "model": "account.account.tag",
+        "odoo_count": 3,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Account Tag"
+      },
+      {
+        "model": "account.analytic.account",
+        "odoo_count": 110,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Analytic Account"
+      },
+      {
+        "model": "account.analytic.plan",
+        "odoo_count": 3,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Analytic Plans"
+      },
+      {
+        "model": "account.bank.statement",
+        "odoo_count": 19,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Bank Statement"
+      },
+      {
+        "model": "account.bank.statement.line",
+        "odoo_count": 4510,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Bank Statement Line"
+      },
+      {
+        "model": "account.full.reconcile",
+        "odoo_count": 333,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Full Reconcile"
+      },
+      {
+        "model": "account.incoterms",
+        "odoo_count": 11,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Incoterms"
+      },
+      {
+        "model": "account.invoice.report",
+        "odoo_count": 2426,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Invoices Statistics"
+      },
+      {
+        "model": "account.invoice_extract.words",
+        "odoo_count": 69,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Extracted words from invoice scan"
+      },
+      {
+        "model": "account.journal",
+        "odoo_count": 13,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Journal"
+      },
+      {
+        "model": "account.move",
+        "odoo_count": 5636,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Journal Entry"
+      },
+      {
+        "model": "account.move.line",
+        "odoo_count": 13226,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Journal Item"
+      },
+      {
+        "model": "account.online.account",
+        "odoo_count": 4,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "representation of an online bank account"
+      },
+      {
+        "model": "account.online.link",
+        "odoo_count": 2,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Bank Connection"
+      },
+      {
+        "model": "account.partial.reconcile",
+        "odoo_count": 370,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Partial Reconcile"
+      },
+      {
+        "model": "account.payment",
+        "odoo_count": 104,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Payments"
+      },
+      {
+        "model": "account.payment.method",
+        "odoo_count": 6,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Payment Methods"
+      },
+      {
+        "model": "account.payment.method.line",
+        "odoo_count": 21,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Payment Methods"
+      },
+      {
+        "model": "account.payment.term",
+        "odoo_count": 13,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Payment Terms"
+      },
+      {
+        "model": "account.payment.term.line",
+        "odoo_count": 15,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Payment Terms Line"
+      },
+      {
+        "model": "account.reconcile.model",
+        "odoo_count": 4,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Preset to create journal entries during a invoices and payments matching"
+      },
+      {
+        "model": "account.reconcile.model.line",
+        "odoo_count": 2,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Rules for the reconciliation model"
+      },
+      {
+        "model": "account.report",
+        "odoo_count": 22,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Accounting Report"
+      },
+      {
+        "model": "account.report.column",
+        "odoo_count": 98,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Accounting Report Column"
+      },
+      {
+        "model": "account.report.expression",
+        "odoo_count": 157,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Accounting Report Expression"
+      },
+      {
+        "model": "account.report.line",
+        "odoo_count": 70,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Accounting Report Line"
+      },
+      {
+        "model": "account.tax",
+        "odoo_count": 7,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Tax"
+      },
+      {
+        "model": "account.tax.group",
+        "odoo_count": 2,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Tax Group"
+      },
+      {
+        "model": "account.tax.repartition.line",
+        "odoo_count": 28,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Tax Repartition Line"
+      },
+      {
+        "model": "account_followup.followup.line",
+        "odoo_count": 1,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Follow-up Criteria"
+      },
+      {
+        "model": "appointment.question",
+        "odoo_count": 5,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Appointment Questions"
+      },
+      {
+        "model": "appointment.slot",
+        "odoo_count": 292,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Appointment: Time Slot"
+      },
+      {
+        "model": "appointment.type",
+        "odoo_count": 34,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Appointment Type"
+      },
+      {
+        "model": "approval.approver",
+        "odoo_count": 171,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Approver"
+      },
+      {
+        "model": "approval.category",
+        "odoo_count": 16,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Approval Category"
+      },
+      {
+        "model": "approval.category.approver",
+        "odoo_count": 6,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Approval Type Approver"
+      },
+      {
+        "model": "approval.request",
+        "odoo_count": 103,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Approval Request"
+      },
+      {
+        "model": "auth.oauth.provider",
+        "odoo_count": 3,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "OAuth2 provider"
+      },
+      {
+        "model": "auth_totp.device",
+        "odoo_count": 6,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Authentication Device"
+      },
+      {
+        "model": "barcode.nomenclature",
+        "odoo_count": 2,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Barcode Nomenclature"
+      },
+      {
+        "model": "barcode.rule",
+        "odoo_count": 34,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Barcode Rule"
+      },
+      {
+        "model": "base.automation",
+        "odoo_count": 3,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Automation Rule"
+      },
+      {
+        "model": "base.geo_provider",
+        "odoo_count": 2,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Geo Provider"
+      },
+      {
+        "model": "base_import.mapping",
+        "odoo_count": 130,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Base Import Mapping"
+      },
+      {
+        "model": "blog.blog",
+        "odoo_count": 4,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Blog"
+      },
+      {
+        "model": "blog.post",
+        "odoo_count": 13,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Blog Post"
+      },
+      {
+        "model": "budget.analytic",
+        "odoo_count": 1,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Budget"
+      },
+      {
+        "model": "budget.line",
+        "odoo_count": 1,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Budget Line"
+      },
+      {
+        "model": "budget.report",
+        "odoo_count": 132277,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Budget Report"
+      },
+      {
+        "model": "bus.presence",
+        "odoo_count": 1,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "User Presence"
+      },
+      {
+        "model": "calendar.alarm",
+        "odoo_count": 68,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Event Alarm"
+      },
+      {
+        "model": "calendar.attendee",
+        "odoo_count": 789845,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Calendar Attendee Information"
+      },
+      {
+        "model": "calendar.event",
+        "odoo_count": 84126,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Calendar Event"
+      },
+      {
+        "model": "calendar.event.type",
+        "odoo_count": 2,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Event Meeting Type"
+      },
+      {
+        "model": "calendar.filters",
+        "odoo_count": 30,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Calendar Filters"
+      },
+      {
+        "model": "calendar.recurrence",
+        "odoo_count": 696,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Event Recurrence Rule"
+      },
+      {
+        "model": "crm.activity.report",
+        "odoo_count": 31,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "CRM Activity Analysis"
+      },
+      {
+        "model": "crm.lead.scoring.frequency",
+        "odoo_count": 18,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Lead Scoring Frequency"
+      },
+      {
+        "model": "crm.lead.scoring.frequency.field",
+        "odoo_count": 7,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Fields that can be used for predictive lead scoring computation"
+      },
+      {
+        "model": "crm.recurring.plan",
+        "odoo_count": 4,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "CRM Recurring revenue plans"
+      },
+      {
+        "model": "crm.team",
+        "odoo_count": 7,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Sales Team"
+      },
+      {
+        "model": "crm.team.member",
+        "odoo_count": 17,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Sales Team Member"
+      },
+      {
+        "model": "data_cleaning.model",
+        "odoo_count": 1,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Cleaning Model"
+      },
+      {
+        "model": "data_cleaning.record",
+        "odoo_count": 25,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Cleaning Record"
+      },
+      {
+        "model": "data_cleaning.rule",
+        "odoo_count": 5,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Cleaning Rule"
+      },
+      {
+        "model": "data_merge.group",
+        "odoo_count": 169,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Deduplication Group"
+      },
+      {
+        "model": "data_merge.model",
+        "odoo_count": 13,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Deduplication Model"
+      },
+      {
+        "model": "data_merge.record",
+        "odoo_count": 573,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Deduplication Record"
+      },
+      {
+        "model": "data_merge.rule",
+        "odoo_count": 19,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Deduplication Rule"
+      },
+      {
+        "model": "decimal.precision",
+        "odoo_count": 9,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Decimal Precision"
+      },
+      {
+        "model": "digest.digest",
+        "odoo_count": 1,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Digest"
+      },
+      {
+        "model": "digest.tip",
+        "odoo_count": 47,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Digest Tips"
+      },
+      {
+        "model": "discuss.channel",
+        "odoo_count": 316,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Discussion Channel"
+      },
+      {
+        "model": "discuss.channel.member",
+        "odoo_count": 608,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Channel Member"
+      },
+      {
+        "model": "documents.access",
+        "odoo_count": 12360,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Document / Partner"
+      },
+      {
+        "model": "documents.redirect",
+        "odoo_count": 29,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Document Redirect"
+      },
+      {
+        "model": "event.event",
+        "odoo_count": 4,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Event"
+      },
+      {
+        "model": "event.lead.rule",
+        "odoo_count": 1,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Event Lead Rules"
+      },
+      {
+        "model": "event.mail",
+        "odoo_count": 14,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Event Automated Mailing"
+      },
+      {
+        "model": "event.mail.registration",
+        "odoo_count": 100,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Registration Mail Scheduler"
+      },
+      {
+        "model": "event.question",
+        "odoo_count": 18,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Event Question"
+      },
+      {
+        "model": "event.registration",
+        "odoo_count": 71,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Event Registration"
+      },
+      {
+        "model": "event.registration.answer",
+        "odoo_count": 105,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Event Registration Answer"
+      },
+      {
+        "model": "event.sale.report",
+        "odoo_count": 71,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Event Sales Report"
+      },
+      {
+        "model": "event.stage",
+        "odoo_count": 6,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Event Stage"
+      },
+      {
+        "model": "event.track.stage",
+        "odoo_count": 6,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Event Track Stage"
+      },
+      {
+        "model": "event.type",
+        "odoo_count": 1,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Event Template"
+      },
+      {
+        "model": "event.type.mail",
+        "odoo_count": 3,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Mail Scheduling on Event Category"
+      },
+      {
+        "model": "expense.sample.receipt",
+        "odoo_count": 1,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Try Sample Receipts"
+      },
+      {
+        "model": "fetchmail.server",
+        "odoo_count": 1,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Incoming Mail Server"
+      },
+      {
+        "model": "forum.forum",
+        "odoo_count": 1,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Forum"
+      },
+      {
+        "model": "forum.post.reason",
+        "odoo_count": 13,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Post Closing Reason"
+      },
+      {
+        "model": "gamification.badge",
+        "odoo_count": 38,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Gamification Badge"
+      },
+      {
+        "model": "gamification.badge.user",
+        "odoo_count": 131,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Gamification User Badge"
+      },
+      {
+        "model": "gamification.challenge",
+        "odoo_count": 40,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Gamification Challenge"
+      },
+      {
+        "model": "gamification.challenge.line",
+        "odoo_count": 47,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Gamification generic goal for challenge"
+      },
+      {
+        "model": "gamification.goal",
+        "odoo_count": 169,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Gamification Goal"
+      },
+      {
+        "model": "gamification.goal.definition",
+        "odoo_count": 53,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Gamification Goal Definition"
+      },
+      {
+        "model": "gamification.karma.rank",
+        "odoo_count": 5,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Rank based on karma"
+      },
+      {
+        "model": "gamification.karma.tracking",
+        "odoo_count": 57,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Track Karma Changes"
+      },
+      {
+        "model": "helpdesk.sla",
+        "odoo_count": 2,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Helpdesk SLA Policies"
+      },
+      {
+        "model": "helpdesk.sla.report.analysis",
+        "odoo_count": 1,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "SLA Status Analysis"
+      },
+      {
+        "model": "helpdesk.sla.status",
+        "odoo_count": 1,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Ticket SLA Status"
+      },
+      {
+        "model": "helpdesk.stage",
+        "odoo_count": 5,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Helpdesk Stage"
+      },
+      {
+        "model": "helpdesk.tag",
+        "odoo_count": 7,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Helpdesk Tags"
+      },
+      {
+        "model": "helpdesk.team",
+        "odoo_count": 3,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Helpdesk Team"
+      },
+      {
+        "model": "helpdesk.ticket",
+        "odoo_count": 34,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Helpdesk Ticket"
+      },
+      {
+        "model": "helpdesk.ticket.report.analysis",
+        "odoo_count": 34,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Ticket Analysis"
+      },
+      {
+        "model": "hr.applicant.category",
+        "odoo_count": 61,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Category of applicant"
+      },
+      {
+        "model": "hr.applicant.refuse.reason",
+        "odoo_count": 8,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Refuse Reason of Applicant"
+      },
+      {
+        "model": "hr.appraisal",
+        "odoo_count": 148,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Employee Appraisal"
+      },
+      {
+        "model": "hr.appraisal.goal",
+        "odoo_count": 13,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Appraisal Goal"
+      },
+      {
+        "model": "hr.appraisal.note",
+        "odoo_count": 4,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Appraisal Assessment Note"
+      },
+      {
+        "model": "hr.appraisal.report",
+        "odoo_count": 148,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Appraisal Statistics"
+      },
+      {
+        "model": "hr.appraisal.skill",
+        "odoo_count": 1709,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Employee Skills"
+      },
+      {
+        "model": "hr.appraisal.skill.report",
+        "odoo_count": 278,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Appraisal Skills Report"
+      },
+      {
+        "model": "hr.appraisal.template",
+        "odoo_count": 1,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Employee Appraisal Template"
+      },
+      {
+        "model": "hr.candidate",
+        "odoo_count": 224,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Candidate"
+      },
+      {
+        "model": "hr.contract.employee.report",
+        "odoo_count": 3571,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Contract and Employee Analysis Report"
+      },
+      {
+        "model": "hr.contract.history",
+        "odoo_count": 85,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Contract history"
+      },
+      {
+        "model": "hr.contract.salary.benefit.type",
+        "odoo_count": 5,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Contract Benefit Type"
+      },
+      {
+        "model": "hr.contract.salary.offer.refusal.reason",
+        "odoo_count": 6,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Salary Offer Refusal Reasons"
+      },
+      {
+        "model": "hr.contract.salary.personal.info",
+        "odoo_count": 23,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Salary Package Personal Info"
+      },
+      {
+        "model": "hr.contract.salary.personal.info.type",
+        "odoo_count": 7,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Salary Package Personal Info Type"
+      },
+      {
+        "model": "hr.contract.salary.personal.info.value",
+        "odoo_count": 7,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Salary Package Personal Info Value"
+      },
+      {
+        "model": "hr.contract.salary.resume",
+        "odoo_count": 6,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Salary Package Resume"
+      },
+      {
+        "model": "hr.contract.salary.resume.category",
+        "odoo_count": 4,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Salary Package Resume Category"
+      },
+      {
+        "model": "hr.contract.signatory",
+        "odoo_count": 396,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Contract Signatories"
+      },
+      {
+        "model": "hr.contract.type",
+        "odoo_count": 13,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Contract Type"
+      },
+      {
+        "model": "hr.departure.reason",
+        "odoo_count": 5,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Departure Reason"
+      },
+      {
+        "model": "hr.employee.category",
+        "odoo_count": 31,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Employee Category"
+      },
+      {
+        "model": "hr.employee.skill.log",
+        "odoo_count": 2637,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Skills History"
+      },
+      {
+        "model": "hr.employee.skill.report",
+        "odoo_count": 1998,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Employee Skills Report"
+      },
+      {
+        "model": "hr.job.platform",
+        "odoo_count": 3,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Job Platforms"
+      },
+      {
+        "model": "hr.leave",
+        "odoo_count": 1591,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Time Off"
+      },
+      {
+        "model": "hr.leave.accrual.level",
+        "odoo_count": 15,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Accrual Plan Level"
+      },
+      {
+        "model": "hr.leave.accrual.plan",
+        "odoo_count": 15,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Accrual Plan"
+      },
+      {
+        "model": "hr.leave.allocation",
+        "odoo_count": 161,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Time Off Allocation"
+      },
+      {
+        "model": "hr.leave.employee.type.report",
+        "odoo_count": 1687,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Time Off Summary / Report"
+      },
+      {
+        "model": "hr.leave.report",
+        "odoo_count": 1331,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Time Off Summary / Report"
+      },
+      {
+        "model": "hr.leave.report.calendar",
+        "odoo_count": 1572,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Time Off Calendar"
+      },
+      {
+        "model": "hr.leave.type",
+        "odoo_count": 12,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Time Off Type"
+      },
+      {
+        "model": "hr.payroll.dashboard.warning",
+        "odoo_count": 16,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Payroll Dashboard Warning"
+      },
+      {
+        "model": "hr.payroll.structure",
+        "odoo_count": 4,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Salary Structure"
+      },
+      {
+        "model": "hr.payroll.structure.type",
+        "odoo_count": 7,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Salary Structure Type"
+      },
+      {
+        "model": "hr.payslip.input.type",
+        "odoo_count": 5,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Payslip Input Type"
+      },
+      {
+        "model": "hr.recruitment.report",
+        "odoo_count": 224,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Recruitment Analysis Report"
+      },
+      {
+        "model": "hr.recruitment.stage.report",
+        "odoo_count": 294,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Recruitment Stage Analysis"
+      },
+      {
+        "model": "hr.resume.line",
+        "odoo_count": 391,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Resume line of an employee"
+      },
+      {
+        "model": "hr.resume.line.type",
+        "odoo_count": 5,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Type of a resume line"
+      },
+      {
+        "model": "hr.salary.attachment",
+        "odoo_count": 2,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Salary Attachment"
+      },
+      {
+        "model": "hr.salary.rule",
+        "odoo_count": 32,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Salary Rule"
+      },
+      {
+        "model": "hr.salary.rule.category",
+        "odoo_count": 6,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Salary Rule Category"
+      },
+      {
+        "model": "hr.skill.level",
+        "odoo_count": 294,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Skill Level"
+      },
+      {
+        "model": "hr.timesheet.tip",
+        "odoo_count": 5,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Timesheets Leaderboard Tip"
+      },
+      {
+        "model": "hr.work.entry",
+        "odoo_count": 94150,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "HR Work Entry"
+      },
+      {
+        "model": "hr.work.entry.report",
+        "odoo_count": 80877,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Work Entries Analysis Report"
+      },
+      {
+        "model": "hr.work.entry.type",
+        "odoo_count": 10,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "HR Work Entry Type"
+      },
+      {
+        "model": "iap.account",
+        "odoo_count": 4,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "IAP Account"
+      },
+      {
+        "model": "iap.service",
+        "odoo_count": 5,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "IAP Service"
+      },
+      {
+        "model": "ir.actions.act_url",
+        "odoo_count": 9,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Action URL"
+      },
+      {
+        "model": "ir.actions.act_window",
+        "odoo_count": 933,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Action Window"
+      },
+      {
+        "model": "ir.actions.act_window.view",
+        "odoo_count": 564,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Action Window View"
+      },
+      {
+        "model": "ir.actions.act_window_close",
+        "odoo_count": 1352,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Action Window Close"
+      },
+      {
+        "model": "ir.actions.actions",
+        "odoo_count": 1352,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Actions"
+      },
+      {
+        "model": "ir.actions.client",
+        "odoo_count": 45,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Client Action"
+      },
+      {
+        "model": "ir.actions.report",
+        "odoo_count": 87,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Report Action"
+      },
+      {
+        "model": "ir.actions.server",
+        "odoo_count": 278,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Server Action"
+      },
+      {
+        "model": "ir.actions.todo",
+        "odoo_count": 3,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Configuration Wizards"
+      },
+      {
+        "model": "ir.asset",
+        "odoo_count": 149,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Asset"
+      },
+      {
+        "model": "ir.attachment",
+        "odoo_count": 15700,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Attachment"
+      },
+      {
+        "model": "ir.attachment.report",
+        "odoo_count": 3694,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Storage"
+      },
+      {
+        "model": "ir.config_parameter",
+        "odoo_count": 80,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "System Parameter"
+      },
+      {
+        "model": "ir.cron",
+        "odoo_count": 81,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Scheduled Actions"
+      },
+      {
+        "model": "ir.cron.progress",
+        "odoo_count": 17075,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Progress of Scheduled Actions"
+      },
+      {
+        "model": "ir.default",
+        "odoo_count": 32,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Default Values"
+      },
+      {
+        "model": "ir.embedded.actions",
+        "odoo_count": 19,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Embedded Actions"
+      },
+      {
+        "model": "ir.exports",
+        "odoo_count": 5,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Exports"
+      },
+      {
+        "model": "ir.exports.line",
+        "odoo_count": 41,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Exports Line"
+      },
+      {
+        "model": "ir.filters",
+        "odoo_count": 98,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Filters"
+      },
+      {
+        "model": "ir.logging",
+        "odoo_count": 26,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Logging"
+      },
+      {
+        "model": "ir.mail_server",
+        "odoo_count": 1,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Mail Server"
+      },
+      {
+        "model": "ir.model",
+        "odoo_count": 925,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Models"
+      },
+      {
+        "model": "ir.model.access",
+        "odoo_count": 1767,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Model Access"
+      },
+      {
+        "model": "ir.model.constraint",
+        "odoo_count": 4658,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Model Constraint"
+      },
+      {
+        "model": "ir.model.data",
+        "odoo_count": 53111,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Model Data"
+      },
+      {
+        "model": "ir.model.fields",
+        "odoo_count": 19988,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Fields"
+      },
+      {
+        "model": "ir.model.fields.selection",
+        "odoo_count": 3850,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Fields Selection"
+      },
+      {
+        "model": "ir.model.relation",
+        "odoo_count": 418,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Relation Model"
+      },
+      {
+        "model": "ir.module.category",
+        "odoo_count": 154,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Application"
+      },
+      {
+        "model": "ir.module.module",
+        "odoo_count": 1331,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Module"
+      },
+      {
+        "model": "ir.module.module.dependency",
+        "odoo_count": 2894,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Module dependency"
+      },
+      {
+        "model": "ir.rule",
+        "odoo_count": 639,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Rule"
+      },
+      {
+        "model": "ir.sequence",
+        "odoo_count": 50,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Sequence"
+      },
+      {
+        "model": "ir.ui.menu",
+        "odoo_count": 717,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Menu"
+      },
+      {
+        "model": "ir.ui.view",
+        "odoo_count": 5683,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "View"
+      },
+      {
+        "model": "ir.ui.view.custom",
+        "odoo_count": 1,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Custom View"
+      },
+      {
+        "model": "knowledge.article.template.category",
+        "odoo_count": 5,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Article Template Category"
+      },
+      {
+        "model": "knowledge.article.thread",
+        "odoo_count": 3,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Article Discussion Thread"
+      },
+      {
+        "model": "l10n_us.1099_box",
+        "odoo_count": 13,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Represents a box on a 1099 box."
+      },
+      {
+        "model": "link.tracker",
+        "odoo_count": 51,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Link Tracker"
+      },
+      {
+        "model": "link.tracker.click",
+        "odoo_count": 8267,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Link Tracker Click"
+      },
+      {
+        "model": "link.tracker.code",
+        "odoo_count": 51,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Link Tracker Code"
+      },
+      {
+        "model": "mail.activity",
+        "odoo_count": 34,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Activity"
+      },
+      {
+        "model": "mail.activity.plan",
+        "odoo_count": 3,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Activity Plan"
+      },
+      {
+        "model": "mail.activity.plan.template",
+        "odoo_count": 12,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Activity plan template"
+      },
+      {
+        "model": "mail.activity.type",
+        "odoo_count": 28,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Activity Type"
+      },
+      {
+        "model": "mail.alias",
+        "odoo_count": 2039,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Email Aliases"
+      },
+      {
+        "model": "mail.alias.domain",
+        "odoo_count": 1,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Email Domain"
+      },
+      {
+        "model": "mail.blacklist",
+        "odoo_count": 12,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Mail Blacklist"
+      },
+      {
+        "model": "mail.canned.response",
+        "odoo_count": 1,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Canned Response"
+      },
+      {
+        "model": "mail.followers",
+        "odoo_count": 766387,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Document Followers"
+      },
+      {
+        "model": "mail.link.preview",
+        "odoo_count": 11,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Store link preview data"
+      },
+      {
+        "model": "mail.mail",
+        "odoo_count": 7081,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Outgoing Mails"
+      },
+      {
+        "model": "mail.message",
+        "odoo_count": 68409,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Message"
+      },
+      {
+        "model": "mail.message.reaction",
+        "odoo_count": 7,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Message Reaction"
+      },
+      {
+        "model": "mail.message.subtype",
+        "odoo_count": 108,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Message subtypes"
+      },
+      {
+        "model": "mail.notification",
+        "odoo_count": 1435,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Message Notifications"
+      },
+      {
+        "model": "mail.push.device",
+        "odoo_count": 143,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Push Notification Device"
+      },
+      {
+        "model": "mail.template",
+        "odoo_count": 82,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Email Templates"
+      },
+      {
+        "model": "mail.tracking.value",
+        "odoo_count": 24257,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Mail Tracking Value"
+      },
+      {
+        "model": "mailing.filter",
+        "odoo_count": 1,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Mailing Favorite Filters"
+      },
+      {
+        "model": "mailing.subscription",
+        "odoo_count": 5339,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Mailing List Subscription"
+      },
+      {
+        "model": "mailing.subscription.optout",
+        "odoo_count": 5,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Mailing Subscription Reason"
+      },
+      {
+        "model": "mailing.trace.report",
+        "odoo_count": 114,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Mass Mailing Statistics"
+      },
+      {
+        "model": "onboarding.onboarding",
+        "odoo_count": 1,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Onboarding"
+      },
+      {
+        "model": "onboarding.onboarding.step",
+        "odoo_count": 7,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Onboarding Step"
+      },
+      {
+        "model": "onboarding.progress",
+        "odoo_count": 1,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Onboarding Progress Tracker"
+      },
+      {
+        "model": "onboarding.progress.step",
+        "odoo_count": 7,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Onboarding Progress Step Tracker"
+      },
+      {
+        "model": "payment.method",
+        "odoo_count": 213,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Payment Method"
+      },
+      {
+        "model": "payment.provider",
+        "odoo_count": 18,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Payment Provider"
+      },
+      {
+        "model": "payment.transaction",
+        "odoo_count": 160,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Payment Transaction"
+      },
+      {
+        "model": "planning.analysis.report",
+        "odoo_count": 10654,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Planning Analysis Report"
+      },
+      {
+        "model": "planning.planning",
+        "odoo_count": 13,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Schedule"
+      },
+      {
+        "model": "planning.recurrency",
+        "odoo_count": 332,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Planning Recurrence"
+      },
+      {
+        "model": "procurement.group",
+        "odoo_count": 43,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Procurement Group"
+      },
+      {
+        "model": "product.attribute",
+        "odoo_count": 8,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Product Attribute"
+      },
+      {
+        "model": "product.category",
+        "odoo_count": 5,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Product Category"
+      },
+      {
+        "model": "product.document",
+        "odoo_count": 1,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Product Document"
+      },
+      {
+        "model": "product.pricelist",
+        "odoo_count": 3,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Pricelist"
+      },
+      {
+        "model": "product.pricelist.item",
+        "odoo_count": 6,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Pricelist Rule"
+      },
+      {
+        "model": "product.removal",
+        "odoo_count": 4,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Removal Strategy"
+      },
+      {
+        "model": "product.tag",
+        "odoo_count": 4,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Product Tag"
+      },
+      {
+        "model": "product.template",
+        "odoo_count": 150,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Product"
+      },
+      {
+        "model": "project.project.stage",
+        "odoo_count": 9,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Project Stage"
+      },
+      {
+        "model": "project.sale.line.employee.map",
+        "odoo_count": 12,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Project Sales line, employee mapping"
+      },
+      {
+        "model": "project.task.burndown.chart.report",
+        "odoo_count": 6459,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Burndown Chart"
+      },
+      {
+        "model": "project.task.stage.personal",
+        "odoo_count": 111,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Personal Task Stage"
+      },
+      {
+        "model": "project.timesheet.forecast.report.analysis",
+        "odoo_count": 114800,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Timesheet & Planning Statistics"
+      },
+      {
+        "model": "project.update",
+        "odoo_count": 180,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Project Update"
+      },
+      {
+        "model": "purchase.bill.line.match",
+        "odoo_count": 83,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Purchase Line and Vendor Bill line matching view"
+      },
+      {
+        "model": "purchase.bill.union",
+        "odoo_count": 75,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Purchases & Bills Union"
+      },
+      {
+        "model": "rating.rating",
+        "odoo_count": 1,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Rating"
+      },
+      {
+        "model": "report.layout",
+        "odoo_count": 7,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Report Layout"
+      },
+      {
+        "model": "report.paperformat",
+        "odoo_count": 15,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Paper Format Config"
+      },
+      {
+        "model": "report.project.task.user",
+        "odoo_count": 1210,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Tasks Analysis"
+      },
+      {
+        "model": "res.bank",
+        "odoo_count": 7,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Bank"
+      },
+      {
+        "model": "res.company",
+        "odoo_count": 1,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Companies"
+      },
+      {
+        "model": "res.country.group",
+        "odoo_count": 6,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Country Group"
+      },
+      {
+        "model": "res.currency",
+        "odoo_count": 169,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Currency"
+      },
+      {
+        "model": "res.device",
+        "odoo_count": 3,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Devices"
+      },
+      {
+        "model": "res.device.log",
+        "odoo_count": 1181,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Device Log"
+      },
+      {
+        "model": "res.groups",
+        "odoo_count": 131,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Access Groups"
+      },
+      {
+        "model": "res.lang",
+        "odoo_count": 92,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Languages"
+      },
+      {
+        "model": "res.partner.bank",
+        "odoo_count": 14,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Bank Accounts"
+      },
+      {
+        "model": "res.partner.iap",
+        "odoo_count": 21,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Partner IAP"
+      },
+      {
+        "model": "res.partner.industry",
+        "odoo_count": 21,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Industry"
+      },
+      {
+        "model": "res.users",
+        "odoo_count": 137,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "User"
+      },
+      {
+        "model": "res.users.apikeys",
+        "odoo_count": 14,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Users API Keys"
+      },
+      {
+        "model": "res.users.log",
+        "odoo_count": 149,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Users Log"
+      },
+      {
+        "model": "res.users.settings",
+        "odoo_count": 105,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "User Settings"
+      },
+      {
+        "model": "resource.calendar",
+        "odoo_count": 14,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Resource Working Time"
+      },
+      {
+        "model": "resource.calendar.attendance",
+        "odoo_count": 129,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Work Detail"
+      },
+      {
+        "model": "resource.calendar.leaves",
+        "odoo_count": 1635,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Resource Time Off Detail"
+      },
+      {
+        "model": "resource.resource",
+        "odoo_count": 105,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Resources"
+      },
+      {
+        "model": "sale.order.close.reason",
+        "odoo_count": 12,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Subscription Close Reason"
+      },
+      {
+        "model": "sale.order.log",
+        "odoo_count": 54,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Sale Order Log"
+      },
+      {
+        "model": "sale.order.log.report",
+        "odoo_count": 54,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Sales Log Analysis Report"
+      },
+      {
+        "model": "sale.report",
+        "odoo_count": 519,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Sales Analysis Report"
+      },
+      {
+        "model": "sale.subscription.plan",
+        "odoo_count": 4,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Subscription Plan"
+      },
+      {
+        "model": "sale.subscription.pricing",
+        "odoo_count": 5,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Pricing rule of subscription products"
+      },
+      {
+        "model": "sale.subscription.report",
+        "odoo_count": 31,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Subscription Analysis"
+      },
+      {
+        "model": "sign.item",
+        "odoo_count": 658,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Fields to be sign on Document"
+      },
+      {
+        "model": "sign.item.option",
+        "odoo_count": 3,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Option of a selection Field"
+      },
+      {
+        "model": "sign.item.role",
+        "odoo_count": 17,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Signature Item Party"
+      },
+      {
+        "model": "sign.item.type",
+        "odoo_count": 18,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Signature Item Type"
+      },
+      {
+        "model": "sign.log",
+        "odoo_count": 1014,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Sign requests access history"
+      },
+      {
+        "model": "sign.request",
+        "odoo_count": 90,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Signature Request"
+      },
+      {
+        "model": "sign.request.item",
+        "odoo_count": 208,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Signature Request Item"
+      },
+      {
+        "model": "sign.template",
+        "odoo_count": 89,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Signature Template"
+      },
+      {
+        "model": "sign.template.tag",
+        "odoo_count": 10,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Sign Template Tag"
+      },
+      {
+        "model": "slide.answer",
+        "odoo_count": 20,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Slide Question's Answer"
+      },
+      {
+        "model": "slide.channel",
+        "odoo_count": 7,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Course"
+      },
+      {
+        "model": "slide.channel.partner",
+        "odoo_count": 75,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Channel / Partners (Members)"
+      },
+      {
+        "model": "slide.channel.tag",
+        "odoo_count": 3,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Channel/Course Tag"
+      },
+      {
+        "model": "slide.channel.tag.group",
+        "odoo_count": 2,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Channel/Course Groups"
+      },
+      {
+        "model": "slide.embed",
+        "odoo_count": 19,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Embedded Slides View Counter"
+      },
+      {
+        "model": "slide.question",
+        "odoo_count": 5,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Content Quiz Question"
+      },
+      {
+        "model": "slide.slide",
+        "odoo_count": 45,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Slides"
+      },
+      {
+        "model": "slide.slide.partner",
+        "odoo_count": 223,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Slide / Partner decorated m2m"
+      },
+      {
+        "model": "slide.slide.resource",
+        "odoo_count": 2,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Additional resource for a particular slide"
+      },
+      {
+        "model": "slide.tag",
+        "odoo_count": 2,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Slide Tag"
+      },
+      {
+        "model": "sms.template",
+        "odoo_count": 7,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "SMS Templates"
+      },
+      {
+        "model": "social.media",
+        "odoo_count": 5,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Social Media"
+      },
+      {
+        "model": "social.stream.type",
+        "odoo_count": 9,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Social Stream Post"
+      },
+      {
+        "model": "spreadsheet.contributor",
+        "odoo_count": 64,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Spreadsheet Contributor"
+      },
+      {
+        "model": "spreadsheet.dashboard",
+        "odoo_count": 23,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Spreadsheet Dashboard"
+      },
+      {
+        "model": "spreadsheet.dashboard.group",
+        "odoo_count": 9,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Group of dashboards"
+      },
+      {
+        "model": "spreadsheet.revision",
+        "odoo_count": 219,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Collaborative spreadsheet revision"
+      },
+      {
+        "model": "stock.location",
+        "odoo_count": 16,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Inventory Locations"
+      },
+      {
+        "model": "stock.move",
+        "odoo_count": 202,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Stock Move"
+      },
+      {
+        "model": "stock.move.line",
+        "odoo_count": 172,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Product Moves (Stock Move Line)"
+      },
+      {
+        "model": "stock.picking",
+        "odoo_count": 44,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Transfer"
+      },
+      {
+        "model": "stock.picking.type",
+        "odoo_count": 9,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Picking Type"
+      },
+      {
+        "model": "stock.route",
+        "odoo_count": 5,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Inventory Routes"
+      },
+      {
+        "model": "stock.rule",
+        "odoo_count": 6,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Stock Rule"
+      },
+      {
+        "model": "stock.warehouse",
+        "odoo_count": 1,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Warehouse"
+      },
+      {
+        "model": "survey.question",
+        "odoo_count": 80,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Survey Question"
+      },
+      {
+        "model": "survey.question.answer",
+        "odoo_count": 209,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Survey Label"
+      },
+      {
+        "model": "survey.survey",
+        "odoo_count": 12,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Survey"
+      },
+      {
+        "model": "survey.user_input",
+        "odoo_count": 204,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Survey User Input"
+      },
+      {
+        "model": "survey.user_input.line",
+        "odoo_count": 2929,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Survey User Input Line"
+      },
+      {
+        "model": "theme.ir.asset",
+        "odoo_count": 10,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Theme Asset"
+      },
+      {
+        "model": "theme.ir.attachment",
+        "odoo_count": 171,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Theme Attachments"
+      },
+      {
+        "model": "theme.ir.ui.view",
+        "odoo_count": 142,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Theme UI View"
+      },
+      {
+        "model": "timer.timer",
+        "odoo_count": 1,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Timer Module"
+      },
+      {
+        "model": "timesheets.analysis.report",
+        "odoo_count": 64122,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Timesheets Analysis Report"
+      },
+      {
+        "model": "uom.category",
+        "odoo_count": 7,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Product UoM Categories"
+      },
+      {
+        "model": "uom.uom",
+        "odoo_count": 27,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Product Unit of Measure"
+      },
+      {
+        "model": "utm.stage",
+        "odoo_count": 1,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Campaign Stage"
+      },
+      {
+        "model": "utm.tag",
+        "odoo_count": 1,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "UTM Tag"
+      },
+      {
+        "model": "web_tour.tour",
+        "odoo_count": 27,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Tours"
+      },
+      {
+        "model": "website",
+        "odoo_count": 3,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Website"
+      },
+      {
+        "model": "website.configurator.feature",
+        "odoo_count": 15,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Website Configurator Feature"
+      },
+      {
+        "model": "website.menu",
+        "odoo_count": 57,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Website Menu"
+      },
+      {
+        "model": "website.page",
+        "odoo_count": 81,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Page"
+      },
+      {
+        "model": "website.route",
+        "odoo_count": 445,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "All Website Route"
+      },
+      {
+        "model": "website.snippet.filter",
+        "odoo_count": 5,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Website Snippet Filter"
+      },
+      {
+        "model": "website.track",
+        "odoo_count": 173497,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Visited Pages"
+      },
+      {
+        "model": "website.visitor",
+        "odoo_count": 127921,
+        "json_count": 0,
+        "sqlite_count": 0,
+        "display_name": "Website Visitor"
+      }
+    ],
+    "IMPORT_NEEDED": [
+      {
+        "model": "account.analytic.line",
+        "odoo_count": 66139,
+        "json_count": 66121,
+        "sqlite_count": 0,
+        "display_name": "Analytic Line"
+      },
+      {
+        "model": "crm.lead",
+        "odoo_count": 371,
+        "json_count": 371,
+        "sqlite_count": 0,
+        "display_name": "Lead/Opportunity"
+      },
+      {
+        "model": "crm.lost.reason",
+        "odoo_count": 15,
+        "json_count": 15,
+        "sqlite_count": 0,
+        "display_name": "Opp. Lost Reason"
+      },
+      {
+        "model": "crm.stage",
+        "odoo_count": 6,
+        "json_count": 6,
+        "sqlite_count": 0,
+        "display_name": "CRM Stages"
+      },
+      {
+        "model": "crm.tag",
+        "odoo_count": 21,
+        "json_count": 21,
+        "sqlite_count": 0,
+        "display_name": "CRM Tag"
+      },
+      {
+        "model": "documents.document",
+        "odoo_count": 841,
+        "json_count": 50,
+        "sqlite_count": 0,
+        "display_name": "Document"
+      },
+      {
+        "model": "documents.tag",
+        "odoo_count": 37,
+        "json_count": 37,
+        "sqlite_count": 0,
+        "display_name": "Tag"
+      },
+      {
+        "model": "hr.applicant",
+        "odoo_count": 224,
+        "json_count": 224,
+        "sqlite_count": 0,
+        "display_name": "Applicant"
+      },
+      {
+        "model": "hr.contract",
+        "odoo_count": 110,
+        "json_count": 110,
+        "sqlite_count": 0,
+        "display_name": "Employee Contract"
+      },
+      {
+        "model": "hr.department",
+        "odoo_count": 13,
+        "json_count": 13,
+        "sqlite_count": 0,
+        "display_name": "Department"
+      },
+      {
+        "model": "hr.employee",
+        "odoo_count": 105,
+        "json_count": 105,
+        "sqlite_count": 0,
+        "display_name": "Employee"
+      },
+      {
+        "model": "hr.employee.public",
+        "odoo_count": 105,
+        "json_count": 105,
+        "sqlite_count": 0,
+        "display_name": "Public Employee"
+      },
+      {
+        "model": "hr.employee.skill",
+        "odoo_count": 1998,
+        "json_count": 1998,
+        "sqlite_count": 0,
+        "display_name": "Skill level for an employee"
+      },
+      {
+        "model": "hr.expense",
+        "odoo_count": 249,
+        "json_count": 249,
+        "sqlite_count": 0,
+        "display_name": "Expense"
+      },
+      {
+        "model": "hr.expense.sheet",
+        "odoo_count": 167,
+        "json_count": 167,
+        "sqlite_count": 0,
+        "display_name": "Expense Report"
+      },
+      {
+        "model": "hr.job",
+        "odoo_count": 57,
+        "json_count": 57,
+        "sqlite_count": 0,
+        "display_name": "Job Position"
+      },
+      {
+        "model": "hr.recruitment.degree",
+        "odoo_count": 5,
+        "json_count": 5,
+        "sqlite_count": 0,
+        "display_name": "Applicant Degree"
+      },
+      {
+        "model": "hr.recruitment.source",
+        "odoo_count": 57,
+        "json_count": 57,
+        "sqlite_count": 0,
+        "display_name": "Source of Applicants"
+      },
+      {
+        "model": "hr.recruitment.stage",
+        "odoo_count": 6,
+        "json_count": 6,
+        "sqlite_count": 0,
+        "display_name": "Recruitment Stages"
+      },
+      {
+        "model": "hr.skill",
+        "odoo_count": 449,
+        "json_count": 449,
+        "sqlite_count": 0,
+        "display_name": "Skill"
+      },
+      {
+        "model": "hr.skill.type",
+        "odoo_count": 47,
+        "json_count": 47,
+        "sqlite_count": 0,
+        "display_name": "Skill Type"
+      },
+      {
+        "model": "hr.work.location",
+        "odoo_count": 16,
+        "json_count": 16,
+        "sqlite_count": 0,
+        "display_name": "Work Location"
+      },
+      {
+        "model": "knowledge.article",
+        "odoo_count": 292,
+        "json_count": 292,
+        "sqlite_count": 0,
+        "display_name": "Knowledge Article"
+      },
+      {
+        "model": "knowledge.article.favorite",
+        "odoo_count": 97,
+        "json_count": 97,
+        "sqlite_count": 0,
+        "display_name": "Favorite Article"
+      },
+      {
+        "model": "knowledge.article.member",
+        "odoo_count": 163,
+        "json_count": 163,
+        "sqlite_count": 0,
+        "display_name": "Article Member"
+      },
+      {
+        "model": "knowledge.article.stage",
+        "odoo_count": 3,
+        "json_count": 3,
+        "sqlite_count": 0,
+        "display_name": "Knowledge Stage"
+      },
+      {
+        "model": "knowledge.cover",
+        "odoo_count": 19,
+        "json_count": 19,
+        "sqlite_count": 0,
+        "display_name": "Knowledge Cover"
+      },
+      {
+        "model": "mailing.contact",
+        "odoo_count": 5337,
+        "json_count": 5337,
+        "sqlite_count": 0,
+        "display_name": "Mailing Contact"
+      },
+      {
+        "model": "mailing.list",
+        "odoo_count": 5,
+        "json_count": 5,
+        "sqlite_count": 0,
+        "display_name": "Mailing List"
+      },
+      {
+        "model": "mailing.mailing",
+        "odoo_count": 25,
+        "json_count": 25,
+        "sqlite_count": 0,
+        "display_name": "Mass Mailing"
+      },
+      {
+        "model": "mailing.trace",
+        "odoo_count": 37096,
+        "json_count": 37096,
+        "sqlite_count": 0,
+        "display_name": "Mailing Statistics"
+      },
+      {
+        "model": "planning.role",
+        "odoo_count": 32,
+        "json_count": 32,
+        "sqlite_count": 0,
+        "display_name": "Planning Role"
+      },
+      {
+        "model": "planning.slot",
+        "odoo_count": 10654,
+        "json_count": 10646,
+        "sqlite_count": 0,
+        "display_name": "Planning Shift"
+      },
+      {
+        "model": "product.product",
+        "odoo_count": 150,
+        "json_count": 150,
+        "sqlite_count": 0,
+        "display_name": "Product Variant"
+      },
+      {
+        "model": "project.milestone",
+        "odoo_count": 83,
+        "json_count": 83,
+        "sqlite_count": 0,
+        "display_name": "Project Milestone"
+      },
+      {
+        "model": "project.project",
+        "odoo_count": 106,
+        "json_count": 106,
+        "sqlite_count": 0,
+        "display_name": "Project"
+      },
+      {
+        "model": "project.tags",
+        "odoo_count": 32,
+        "json_count": 32,
+        "sqlite_count": 0,
+        "display_name": "Project Tags"
+      },
+      {
+        "model": "project.task",
+        "odoo_count": 1215,
+        "json_count": 1215,
+        "sqlite_count": 0,
+        "display_name": "Task"
+      },
+      {
+        "model": "project.task.type",
+        "odoo_count": 1062,
+        "json_count": 1062,
+        "sqlite_count": 0,
+        "display_name": "Task Stage"
+      },
+      {
+        "model": "res.country",
+        "odoo_count": 250,
+        "json_count": 250,
+        "sqlite_count": 0,
+        "display_name": "Country"
+      },
+      {
+        "model": "res.country.state",
+        "odoo_count": 1776,
+        "json_count": 1776,
+        "sqlite_count": 0,
+        "display_name": "Country state"
+      },
+      {
+        "model": "res.partner",
+        "odoo_count": 2625,
+        "json_count": 2619,
+        "sqlite_count": 0,
+        "display_name": "Contact"
+      },
+      {
+        "model": "res.partner.category",
+        "odoo_count": 14,
+        "json_count": 14,
+        "sqlite_count": 0,
+        "display_name": "Partner Tags"
+      },
+      {
+        "model": "res.partner.title",
+        "odoo_count": 13,
+        "json_count": 13,
+        "sqlite_count": 0,
+        "display_name": "Partner Title"
+      },
+      {
+        "model": "sale.order",
+        "odoo_count": 164,
+        "json_count": 164,
+        "sqlite_count": 0,
+        "display_name": "Sales Order"
+      },
+      {
+        "model": "sale.order.line",
+        "odoo_count": 875,
+        "json_count": 875,
+        "sqlite_count": 0,
+        "display_name": "Sales Order Line"
+      },
+      {
+        "model": "sale.order.template",
+        "odoo_count": 2,
+        "json_count": 2,
+        "sqlite_count": 0,
+        "display_name": "Quotation Template"
+      },
+      {
+        "model": "sale.order.template.line",
+        "odoo_count": 7,
+        "json_count": 7,
+        "sqlite_count": 0,
+        "display_name": "Quotation Template Line"
+      },
+      {
+        "model": "utm.campaign",
+        "odoo_count": 2,
+        "json_count": 2,
+        "sqlite_count": 0,
+        "display_name": "UTM Campaign"
+      },
+      {
+        "model": "utm.medium",
+        "odoo_count": 12,
+        "json_count": 12,
+        "sqlite_count": 0,
+        "display_name": "UTM Medium"
+      },
+      {
+        "model": "utm.source",
+        "odoo_count": 60,
+        "json_count": 60,
+        "sqlite_count": 0,
+        "display_name": "UTM Source"
+      }
+    ],
+    "ODOO_ONLY": []
+  }
+}

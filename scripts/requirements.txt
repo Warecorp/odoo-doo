@@ -1,0 +1,8 @@
+# Python dependencies for Odoo export scripts
+# Install with: pip install -r requirements.txt
+
+# No external dependencies needed - uses Python stdlib only:
+# - xmlrpc.client (built-in)
+# - json (built-in)
+# - sqlite3 (built-in)
+# - pathlib (built-in)

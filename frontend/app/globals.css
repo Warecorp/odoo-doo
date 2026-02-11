@@ -1,0 +1,200 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222.2 84% 4.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 84% 4.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 84% 4.9%;
+    --primary: 217 70% 50%;
+    --primary-foreground: 210 40% 98%;
+    --secondary: 210 40% 96.1%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+    --accent: 210 40% 96.1%;
+    --accent-foreground: 222.2 47.4% 11.2%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 217 70% 50%;
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+    --primary: 217 70% 50%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 212.7 26.8% 83.9%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* Odoo-inspired styles */
+.odoo-sidebar {
+  @apply w-64 bg-[#714B67] text-white flex flex-col;
+}
+
+.odoo-sidebar-item {
+  @apply flex items-center gap-3 px-4 py-3 text-sm hover:bg-[#5d3e54] transition-colors cursor-pointer;
+}
+
+.odoo-sidebar-item.active {
+  @apply bg-[#5d3e54] border-l-4 border-white;
+}
+
+.odoo-card {
+  @apply bg-white rounded-lg shadow-sm border border-gray-200;
+}
+
+.odoo-kanban-column {
+  @apply bg-gray-100 rounded-lg p-3 min-w-[300px];
+}
+
+.odoo-kanban-card {
+  @apply bg-white rounded-md shadow-sm border border-gray-200 p-4 mb-3 cursor-pointer hover:shadow-md transition-shadow;
+}
+
+/* Calendar styles */
+.fc .fc-toolbar-title {
+  @apply text-lg font-semibold;
+}
+
+.fc .fc-button-primary {
+  @apply bg-primary text-primary-foreground border-primary hover:bg-primary/90;
+}
+
+.fc .fc-day-today {
+  @apply bg-primary/10;
+}
+
+/* Scrollbar styles */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-gray-100;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-gray-400 rounded;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-gray-500;
+}
+
+/* Odoo Knowledge Base CSS Compatibility */
+/* Text colors */
+.text-o-color-1 { color: #00A09D; }
+.text-o-color-2 { color: #875A7B; }
+.text-o-color-3 { color: #F06050; }
+.text-o-color-4 { color: #FFA500; }
+.text-o-color-5 { color: #00875A; }
+
+/* Display utilities */
+.d-block { display: block !important; }
+.d-inline-block { display: inline-block !important; }
+.d-none { display: none !important; }
+
+/* Checklist styles */
+.o_checklist {
+  list-style: none;
+  padding-left: 0;
+}
+
+.o_checklist > li {
+  position: relative;
+  padding-left: 1.75rem;
+  margin-bottom: 0.5rem;
+}
+
+.o_checklist > li::before {
+  content: '☐';
+  position: absolute;
+  left: 0;
+  color: #6c757d;
+  font-size: 1.1em;
+}
+
+.o_checklist > li.o_checked::before {
+  content: '☑';
+  color: #28a745;
+}
+
+/* Knowledge behaviors */
+.o_knowledge_behavior_type_file,
+.o_knowledge_behavior_type_template,
+.o_knowledge_behavior_type_article {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.25rem 0.5rem;
+  background-color: #f8f9fa;
+  border: 1px solid #dee2e6;
+  border-radius: 0.25rem;
+  font-size: 0.875rem;
+  margin: 0.25rem 0;
+}
+
+.o_knowledge_behavior_anchor {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.o_knowledge_behavior_anchor:hover {
+  text-decoration: underline;
+}
+
+/* Text alignment */
+.text-start { text-align: left !important; }
+.text-center { text-align: center !important; }
+.text-end { text-align: right !important; }
+
+/* Font styles */
+.fw-bold { font-weight: 700 !important; }
+.fw-normal { font-weight: 400 !important; }
+.fst-italic { font-style: italic !important; }
+
+/* Spacing utilities */
+.mb-0 { margin-bottom: 0 !important; }
+.mb-1 { margin-bottom: 0.25rem !important; }
+.mb-2 { margin-bottom: 0.5rem !important; }
+.mb-3 { margin-bottom: 1rem !important; }
+.mt-2 { margin-top: 0.5rem !important; }
+.mt-3 { margin-top: 1rem !important; }
+
+/* Highlights */
+mark, .mark {
+  background-color: #fff3cd;
+  padding: 0.125rem 0.25rem;
+}
